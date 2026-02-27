@@ -1,0 +1,217 @@
+* {
+  box-sizing: border-box;
+}
+
+.navbar {
+  background-color: rgb(16, 18, 19) !important;
+  height: 25vh;
+}
+@media screen and (max-width: 576px) {
+  .navbar {
+    height: -moz-fit-content;
+    height: fit-content;
+  }
+}
+
+@media screen and (max-width: 576px) {
+  .brand-container {
+    flex-shrink: 0;
+  }
+}
+
+.collapse {
+  background-color: rgb(16, 18, 19) !important;
+}
+
+.navbar-brand {
+  color: #e4f4ff;
+  font-size: 1.5rem;
+}
+.navbar-brand:hover {
+  color: #e4f4ff;
+}
+
+.nav-link {
+  color: #e4f4ff;
+  transition: transfrom 1s ease-out;
+}
+.nav-link:hover {
+  color: #e4f4ff;
+  transform: translateY(-1%);
+  border-bottom: 2px solid #df4d00;
+}
+
+@media screen and (max-width: 992px) {
+  .nav-button button {
+    min-width: 100%;
+    margin-left: 35%;
+  }
+}
+
+.demobtn {
+  background-color: #df4d00;
+  color: #e4f4ff;
+  border: none;
+  border-radius: 5px;
+}
+
+.design-span {
+  background-color: rgba(24, 36, 47, 0.801);
+  color: #E4F4FF;
+}
+
+.azeret-mono {
+  font-family: "Azeret Mono", monospace;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+
+.main-heading {
+  word-spacing: 20px;
+  width: 90%;
+}
+
+.feature-heading {
+  word-spacing: 20px;
+  width: 90%;
+}
+@media screen and (max-width: 992px) {
+  .feature-heading {
+    flex-direction: column;
+  }
+}
+
+.hero-content {
+  color: #e4f4ff;
+  background-image: radial-gradient(circle at 76.25% 53.9583%, #101213 0%, 1%, rgba(16, 18, 19, 0) 1%), radial-gradient(circle at 94.3538411458% 89.6158854167%, #101213 0%, 20%, rgba(16, 18, 19, 0) 40%), radial-gradient(circle at 1.25% 77.291692098%, rgba(113, 218, 255, 0.15) 0%, 13.596%, rgba(113, 218, 255, 0) 33%), radial-gradient(circle at 12.9166666667% 36.4583333333%, #101213 0%, 29.33%, rgba(16, 18, 19, 0) 70%), radial-gradient(circle at 93.6865234375% 11.42578125%, #101213 0%, 42%, rgba(16, 18, 19, 0) 70%), radial-gradient(circle at 48.9013671875% 49.521484375%, #101213 0%, 100%, rgba(16, 18, 19, 0) 100%);
+  background-size: cover;
+}
+
+.image, .security-img, .hero-img {
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.security-img {
+  height: 350px;
+}
+
+.customers-container {
+  padding-top: 20%;
+  padding-bottom: 5%;
+}
+
+.customers {
+  padding-top: 10%;
+  padding-bottom: 10%;
+}
+@media screen and (max-width: 768px) {
+  .customers {
+    flex-direction: column;
+  }
+}
+
+.leader-container {
+  width: 40%;
+}
+@media screen and (max-width: 768px) {
+  .leader-container {
+    width: 75%;
+    padding-top: 5%;
+    padding-bottom: 5%;
+    justify-content: space-between;
+  }
+}
+
+.single-leader {
+  width: 20%;
+}
+@media screen and (max-width: 768px) {
+  .single-leader {
+    width: -moz-fit-content;
+    width: fit-content;
+  }
+}
+
+.security-span {
+  background-color: rgb(228, 244, 255);
+}
+
+@media screen and (max-width: 576px) {
+  .security-content {
+    padding-left: 5%;
+  }
+}
+
+.security-card {
+  background-color: rgb(16, 18, 19);
+}
+@media screen and (max-width: 768px) {
+  .security-card:nth-child(odd) {
+    margin-bottom: 4%;
+  }
+}
+
+.features-grid {
+  color: #e4f4ff;
+}
+
+.num {
+  background-color: #df4d00;
+  color: #e4f4ff;
+  border: none;
+  width: -moz-fit-content;
+  width: fit-content;
+}
+
+.reason-container {
+  background-color: rgb(239, 248, 255);
+  border: 1px solid rgb(200, 212, 220);
+}
+@media screen and (max-width: 992px) {
+  .reason-container {
+    margin-bottom: 20px;
+  }
+}
+
+footer {
+  box-shadow: 0px 11px 8px -10px #CCC, 0px -11px 8px -10px #CCC;
+}
+
+.footer-brand {
+  text-decoration: none;
+}
+
+.footerbtn {
+  background-color: #df4d00;
+  color: #e4f4ff;
+  border: none;
+}
+
+hr {
+  color: #101213;
+  margin: 0;
+}
+
+@media screen and (max-width: 768px) {
+  .footer-end {
+    flex-direction: column;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .reading-container {
+    flex-direction: column;
+  }
+}
+
+.author {
+  padding-top: 0.5%;
+}
+@media screen and (max-width: 768px) {
+  .author {
+    padding-top: 5%;
+  }
+}/*# sourceMappingURL=page.css.map */

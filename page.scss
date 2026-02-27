@@ -1,0 +1,234 @@
+$hero-bg :
+      radial-gradient(circle at 76.25% 53.9583%, #101213 0%, 1%, rgba(16, 18, 19, 0) 1%),
+      radial-gradient(circle at 94.35384114583333% 89.61588541666666%, #101213 0%, 20%, rgba(16, 18, 19, 0) 40%),
+      radial-gradient(circle at 1.25% 77.29169209798177%, rgba(113, 218, 255, 0.15) 0%, 13.596%, rgba(113, 218, 255, 0) 33%),
+      radial-gradient(circle at 12.916666666666668% 36.45833333333333%, #101213 0%, 29.33%, rgba(16, 18, 19, 0) 70%),
+      radial-gradient(circle at 93.6865234375% 11.42578125%, #101213 0%, 42%, rgba(16, 18, 19, 0) 70%),
+      radial-gradient(circle at 48.9013671875% 49.521484375%, #101213 0%, 100%, rgba(16, 18, 19, 0) 100%);
+  
+
+* {
+    box-sizing: border-box;
+}
+
+.navbar {
+    background-color: rgb(16 18 19) !important;
+    height: 25vh;
+
+    @media screen and (max-width : 576px) {
+        height: fit-content;
+    }
+}
+
+.brand-container{
+    @media screen and (max-width : 576px) {
+        flex-shrink: 0;
+    }
+}
+
+.collapse{
+    background-color: rgb(16 18 19) !important;
+}
+
+
+.navbar-brand {
+    color: #e4f4ff;
+    font-size: 1.5rem;
+
+    &:hover{
+        color: #e4f4ff;
+    }
+}
+
+.nav-link {
+    color: #e4f4ff;
+    transition: transfrom 1s ease-out;
+
+    &:hover {
+        color: #e4f4ff;
+        transform: translateY(-1%);
+        border-bottom: 2px solid #df4d00;
+    }
+}
+
+.nav-button{
+    button{
+        @media screen and (max-width : 992px) {
+            min-width: 100%;
+            margin-left : 35%;
+        }
+    }
+}
+
+.demobtn {
+    background-color: #df4d00;
+    color: #e4f4ff;
+    border: none;
+    border-radius: 5px;
+}
+
+
+.design-span {
+    background-color: rgba(24, 36, 47, 0.801);
+    color: #E4F4FF;
+}
+
+.azeret-mono {
+    font-family: "Azeret Mono", monospace;
+    font-optical-sizing: auto;
+    font-weight: 300;
+    font-style: normal;
+}
+
+.main-heading {
+    word-spacing: 20px;
+    width: 90%;
+
+}
+
+.feature-heading{
+    word-spacing: 20px;
+    width: 90%;
+
+    @media screen and (max-width : 992px) {
+        flex-direction: column;
+    }
+}
+
+.hero-content {
+    color: #e4f4ff;
+    background-image: $hero-bg;
+    background-size: cover;
+  }
+.image{
+    width: 100%;
+    object-fit: cover;
+}
+.hero-img{
+    @extend .image;
+}
+.security-img{
+    @extend .image;
+    height: 350px;
+    
+}
+
+.customers-container{
+    padding: {
+        top : 20%;
+        bottom: 5%;
+    };
+}
+
+.customers{
+    padding: {
+        top : 10%;
+        bottom: 10%;
+    };
+
+    @media screen and (max-width: 768px) {
+        flex-direction: column;
+    }
+}
+
+.leader-container{
+    width: 40%;
+    @media screen and (max-width: 768px) {
+        width: 75%;
+        padding : {
+            top :5%;
+            bottom : 5%;
+        };
+        justify-content: space-between;
+    }
+}
+
+.single-leader{
+    width: 20%;
+
+    @media screen and (max-width: 768px){
+        width: fit-content;
+    }
+}
+
+.security-span{
+    background-color: rgb(228,244,255);
+}
+
+.security-content{
+    @media screen and (max-width : 576px){
+        padding-left: 5%;
+    }
+}
+
+.security-card{
+    background-color: rgb(16,18,19);
+
+    &:nth-child(odd) {
+        @media screen and (max-width : 768px) {
+            margin-bottom: 4%;
+        }
+    }
+}
+
+
+.features-grid{
+    color: #e4f4ff;
+}
+
+.num{
+    background-color: #df4d00;
+    color: #e4f4ff;
+    border: none;
+    width: fit-content;
+}
+
+.reason-container{
+    background-color: rgb(239,248,255);
+    border: 1px solid rgb(200,212,220);
+    @media screen and (max-width : 992px) {
+        margin-bottom: 20px;
+    }
+}
+
+footer{
+    box-shadow: 
+    0px 11px 8px -10px #CCC,
+    0px -11px 8px -10px #CCC;
+}
+
+.footer-brand{
+    text-decoration: none;
+}
+
+.footerbtn{
+    background-color: #df4d00;
+    color: #e4f4ff;
+    border: none;
+}
+
+hr{
+    color: #101213;
+    margin: 0;
+}
+
+.footer-end{
+    @media screen and (max-width: 768px) {
+        flex-direction: column;
+    }
+}
+
+.reading-container{
+    @media screen and (max-width: 768px) {
+        flex-direction: column;
+    }
+}
+
+.author{
+    padding-top: 0.5%;
+    @media screen and (max-width: 768px) {
+        padding : {
+            top : 5%;
+        }
+    }
+}
